@@ -97,3 +97,4 @@ For an archive build, open `ios/Runner.xcworkspace` in Xcode, select a signing t
   - [Viva Presentation Slides (PPTX)](docs/Budget_Planner_Presentation.pptx)
 - **Markdown Sources:**
   - [proposal.md](docs/proposal.md) | [documentation.md](docs/documentation.md) | [user_manual.md](docs/user_manual.md) | [slides_outline.md](docs/slides_outline.md)
+it's checking commit 
